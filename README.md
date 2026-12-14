@@ -8,7 +8,7 @@ int/float/date/datetime/bool inference, empty cells → `None`), JSON endpoints
 come back decoded. One runtime dependency: **httpx**. pandas is an optional
 extra.
 
-Part of [KITA](https://github.com/cunicopia-dev) — Keith's Information
+Part of [KITA](https://github.com/cunicopia-dev/kita) — Keith's Information
 Technology Architecture, the reusable platform behind kita micro-SaaS builds.
 Pairs with **kita-api** (the server-side route/envelope conventions this
 client expects).

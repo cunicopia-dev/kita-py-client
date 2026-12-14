@@ -7,11 +7,9 @@ name = "restkit"
 description = "Typed Python client template for any REST API: typed rows or pandas DataFrames over HTTP."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
-authors = [{ name = "kita" }]
-
-[project.urls]
-Repository = "https://github.com/cunicopia-dev/kita-py-client"
+license = { text = "Apache-2.0" }
+version = "0.1.0"
+authors = [{ name = "The kita authors" }]
 keywords = ["api-client", "rest", "typed", "csv", "pandas"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -22,6 +20,9 @@ classifiers = [
 # One runtime dependency. pandas is an extra so notebook users don't inherit
 # a heavy tree; everything else is the standard library.
 dependencies = ["httpx>=0.27,<1"]
+
+[project.urls]
+Repository = "https://github.com/cunicopia-dev/kita-py-client"
 
 [project.optional-dependencies]
 pandas = ["pandas>=2.0"]

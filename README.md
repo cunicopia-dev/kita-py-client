@@ -109,4 +109,7 @@ python example/hello_client.py   # mock transport, nothing leaves the machine
 
 ## License
 
-MIT.
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-py-client, keep the NOTICE with your copy.
+
+kita-py-client is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
